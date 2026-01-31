@@ -1,1 +1,76 @@
-pipippkdzi
+<html lang="fr">
+    
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculette -30 jours</title>
+</head>
+
+<body>
+    <h1>Calculette -30 jours</h1>
+    <label for="dateInput">Entrez la date de démarrage :</label>
+    <input type="date" id="dateInput">
+    <br><br>
+    <button onclick="calculerDate()">Calculer</button>
+    <p id="resultat"></p>
+</body>
+
+<style>
+body{
+    font-family: Arial;
+    color: #031f30;
+}
+h1 {
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+label{
+    font-size: 14px;
+    font-weight: normal;
+    text-decoration: normal;
+}
+
+input{
+    font-size: 14px;
+    font-weight: normal;
+}
+
+    button{
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: normal;
+}
+
+h2{
+font-size: 25px;
+font-weight: bold;
+text-decoration: normal;
+}
+
+p{
+ font-family: Arial;
+color: #8D5FFF;
+font-size: 25px;
+font-weight: bold;
+text-decoration: normal;
+
+}
+
+</style>
+
+<script>
+        function calculerDate() {
+            var dateEntree = document.getElementById('dateInput').value;
+            if (dateEntree) {
+                var date = new Date(dateEntree);
+                date.setDate(date.getDate() - 30); // soustraire 30 jours
+                document.getElementById('resultat').innerText = "Vous pouvez commencer la commande de matériel dès les : " + date.toLocaleDateString();
+            } else {
+                document.getElementById('resultat').innerText = "Veuillez entrer une date valide.";
+            }
+        }
+</script>
+
+</html>
