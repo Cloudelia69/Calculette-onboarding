@@ -41,6 +41,7 @@ input{
     font-size: 25px;
     font-weight: bold;
     text-decoration: normal;
+    background-color: #EEEEEE;
 }
 
 h2{
@@ -66,7 +67,7 @@ text-decoration: normal;
             if (dateEntree) {
                 var date = new Date(dateEntree);
                 date.setDate(date.getDate() - 30); // soustraire 30 jours
-                document.getElementById('resultat').innerText = "Vous pouvez commencer la commande de matériel dès les : " + date.toLocaleDateString();
+                document.getElementById('resultat').innerText = "Vous pouvez commencer la commande de matériel dès le : " + date.toLocaleDateString();
             } else {
                 document.getElementById('resultat').innerText = "Veuillez entrer une date valide.";
             }
